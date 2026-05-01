@@ -1,0 +1,40 @@
+county,latest_year_count,predicted_2027_count,expected_growth
+King,10553,17791,7238
+Snohomish,2764,5196,2432
+Pierce,1649,3305,1656
+Clark,1150,2611,1461
+Kitsap,486,1338,852
+Thurston,522,1248,726
+Spokane,538,1127,589
+Whatcom,334,805,471
+Benton,220,579,359
+Skagit,141,480,339
+Island,162,429,267
+Yakima,106,281,175
+Chelan,104,268,164
+Cowlitz,105,221,116
+Mason,61,208,147
+Clallam,75,204,129
+Jefferson,63,196,133
+Lewis,72,173,101
+Franklin,71,166,95
+Kittitas,57,164,107
+Grant,68,164,96
+Grays Harbor,60,151,91
+San Juan,43,132,89
+Walla Walla,54,114,60
+Douglas,30,94,64
+Whitman,36,80,44
+Klickitat,31,73,42
+Okanogan,23,63,40
+Stevens,24,53,29
+Pacific,19,51,32
+Skamania,14,40,26
+Adams,4,18,14
+Pend Oreille,7,17,10
+Asotin,6,16,10
+Lincoln,5,12,7
+Wahkiakum,4,12,8
+Ferry,5,8,3
+Columbia,1,4,3
+Garfield,1,1,0

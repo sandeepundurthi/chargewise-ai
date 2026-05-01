@@ -1,0 +1,19 @@
+import pandas as pd
+
+chargers = pd.read_csv("data/raw/charging_stations.csv")
+
+important_cols = [
+    "Station Name",
+    "City",
+    "State",
+    "ZIP",
+    "County",
+    "EV Level1 EVSE Num",
+    "EV Level2 EVSE Num",
+    "EV DC Fast Count",
+    "Latitude",
+    "Longitude"
+]
+
+print(chargers[important_cols].head())
+print(chargers[important_cols].isnull().sum())
